@@ -1,0 +1,1256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The AI Dictionary, by the AI Chef</title>
+<meta name="description" content="Tap a word in the pot and get the kitchen version. AI words in plain English, by Kola, the AI Chef.">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #FFFFFF;
+    --ink: #1F1F1F;
+    --muted: #5F6368;
+    --line: #DADCE0;
+    --soft: #F1F3F4;
+    --green: #1F6B4A;
+    --green-deep: #174F37;
+    --check: #EEF6EF;
+    --check-line: #CFE3D2;
+    --marker: #FDE293;
+    --lift: 0 1px 6px rgba(32, 33, 36, 0.28);
+    --rest: 0 1px 2px rgba(60, 64, 67, 0.16);
+    --font: "Google Sans Flex", "Google Sans", Roboto, system-ui, -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    color: var(--ink);
+    background: var(--bg);
+    font-family: var(--font);
+    font-size: 1.0625rem;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  /* the faint neural network behind everything */
+  #net { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
+  a { color: var(--green); }
+  button { font: inherit; color: inherit; }
+  :focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
+
+  .wrap { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+
+  header { padding: 1rem 0 0; text-align: center; }
+  .logo { display: inline-block; margin-bottom: 0.5rem; border-radius: 12px; }
+  .logo img { display: block; height: 52px; width: auto; }
+  @media (min-width: 700px) { header { padding-top: 1.5rem; } .logo img { height: 80px; } }
+  h1 {
+    font-weight: 600;
+    font-size: clamp(1.9rem, 7vw, 3.25rem);
+    line-height: 1.05;
+    letter-spacing: -0.025em;
+    margin: 0 0 0.35rem;
+  }
+  .lede { margin: 0; color: var(--muted); }
+
+  /* Search */
+  .search { position: relative; max-width: 36.5rem; margin: 1rem auto 0; text-align: left; z-index: 5; }
+  .bar {
+    display: flex;
+    align-items: center;
+    height: 52px;
+    padding: 0 0.5rem 0 1.1rem;
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: 26px;
+    transition: box-shadow 0.15s, border-color 0.15s;
+  }
+  .bar:hover, .search.focus .bar { box-shadow: var(--lift); border-color: transparent; }
+  .search.open .bar { border-radius: 26px 26px 0 0; box-shadow: var(--lift); border-color: transparent; }
+  .bar svg { flex: none; width: 20px; height: 20px; fill: #9AA0A6; }
+  #word {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+    margin: 0 0.75rem;
+    padding: 0;
+    font: inherit;
+    font-size: 1.0625rem;
+    color: var(--ink);
+    background: transparent;
+    border: 0;
+    outline: 0;
+    -webkit-appearance: none;
+    appearance: none;
+  }
+  #word::-webkit-search-cancel-button { display: none; }
+  #word::placeholder { color: #80868B; }
+  .clear {
+    flex: none;
+    width: 40px; height: 40px;
+    border: 0;
+    border-radius: 50%;
+    background: transparent;
+    cursor: pointer;
+    display: none;
+    align-items: center;
+    justify-content: center;
+  }
+  .clear svg { fill: var(--muted); }
+  .clear:hover { background: var(--soft); }
+  .search.has-text .clear { display: flex; }
+  .drop {
+    display: none;
+    position: absolute;
+    left: 0; right: 0; top: 52px;
+    margin: 0;
+    padding: 0.25rem 0 0.6rem;
+    list-style: none;
+    background: var(--bg);
+    border-radius: 0 0 24px 24px;
+    box-shadow: 0 4px 6px rgba(32, 33, 36, 0.28);
+    clip-path: inset(0 -12px -12px -12px);
+  }
+  .search.open .drop { display: block; }
+  .drop::before { content: ""; display: block; height: 1px; margin: 0 1rem 0.25rem; background: #E8EAED; }
+  .sug {
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+    width: 100%;
+    min-height: 44px;
+    padding: 0.35rem 1.1rem;
+    border: 0;
+    background: transparent;
+    text-align: left;
+    cursor: pointer;
+  }
+  .sug svg { flex: none; width: 18px; height: 18px; fill: #9AA0A6; }
+  .sug small { color: var(--muted); font-size: 0.9rem; }
+  .sug:hover, .sug.on { background: var(--soft); }
+  .sug-none { padding: 0.5rem 1.1rem; color: var(--muted); font-size: 0.98rem; }
+
+  /* The pot */
+  .stage {
+    position: relative;
+    height: clamp(330px, calc(100svh - 240px), 720px);
+    margin-top: 0.75rem;
+    overflow: hidden;
+  }
+  @media (min-width: 700px) { .stage { height: clamp(460px, calc(100svh - 310px), 720px); } }
+  .pot {
+    position: absolute;
+    left: 50%;
+    bottom: 3.9rem;
+    width: min(54vw, 300px);
+    transform: translateX(-50%);
+    pointer-events: none;
+  }
+  @media (max-height: 700px) { .pot { width: min(44vw, 230px); } }
+  @media (max-height: 600px) { .pot { width: min(36vw, 190px); } }
+  @media (min-width: 700px) { .search { margin-top: 1.5rem; } }
+  .pot-in { position: relative; aspect-ratio: 360 / 350; }
+  .pot .layer { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+  /* the fire is painted live on this canvas, between the back logs and the pot */
+  #fire { position: absolute; left: 16.7%; width: 66.6%; top: 37.2%; height: 58.8%; }
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 0.5rem 1.25rem;
+    font-weight: 500;
+    color: var(--ink);
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: box-shadow 0.15s, background-color 0.15s;
+  }
+  .pill:hover { box-shadow: var(--rest); background: #FAFBFA; }
+  .pill.solid { color: #FFFFFF; background: var(--green); border-color: var(--green); }
+  .pill.solid:hover { background: var(--green-deep); border-color: var(--green-deep); }
+  .stir { position: absolute; left: 50%; bottom: 0.75rem; transform: translateX(-50%); white-space: nowrap; }
+
+  /* Words rising out of the pot */
+  .word {
+    position: absolute;
+    left: 0; top: 0;
+    min-height: 44px;
+    padding: 0.5rem 1.05rem;
+    font-weight: 500;
+    font-size: 1rem;
+    line-height: 1.2;
+    white-space: nowrap;
+    color: var(--ink);
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    box-shadow: var(--rest);
+    cursor: pointer;
+    will-change: transform, opacity;
+    transition: box-shadow 0.15s, background-color 0.15s;
+  }
+  .word.cook { color: #FFFFFF; background: var(--green); border-color: var(--green); }
+  .word:hover, .word:focus-visible { box-shadow: var(--lift); background: var(--marker); color: var(--ink); border-color: transparent; }
+  .word.pop { transition: transform 0.16s ease-out, opacity 0.16s ease-out; opacity: 0 !important; }
+
+  /* Still version, for people who turn motion off */
+  .stage.still { height: auto; overflow: visible; }
+  .stage.still .cloud { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; padding: 1.25rem 0 0.75rem; }
+  .stage.still .word { position: static; }
+  .stage.still .pot { position: static; transform: none; margin: 0 auto; }
+  .stage.still .stir { position: static; transform: none; display: flex; width: max-content; margin: 0.9rem auto 0; }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .pot.wobble .pot-in { animation: wobble 0.6s ease-in-out; transform-origin: 50% 95%; }
+    @keyframes wobble { 20% { transform: rotate(-4deg); } 50% { transform: rotate(3.5deg); } 80% { transform: rotate(-1.5deg); } }
+    .bubble { animation: bubble 2.4s ease-in-out infinite; transform-origin: center; transform-box: fill-box; }
+    .bubble.b2 { animation-delay: 0.8s; }
+    .bubble.b3 { animation-delay: 1.5s; }
+    @keyframes bubble { 0%, 100% { transform: scale(0.5); opacity: 0.3; } 50% { transform: scale(1.15); opacity: 1; } }
+    .glow { animation: glow 0.9s ease-in-out infinite alternate; }
+    @keyframes glow { from { opacity: 0.72; } to { opacity: 1; } }
+    dialog[open] .ticket { animation: print 0.28s cubic-bezier(.2,.7,.2,1); transform-origin: top; }
+    @keyframes print { from { transform: translateY(-16px) scaleY(0.92); opacity: 0; } to { transform: none; opacity: 1; } }
+    summary .chev { transition: transform 0.2s; }
+  }
+
+  /* The order ticket */
+  dialog {
+    border: 0;
+    padding: 12px 0 0;
+    background: transparent;
+    width: min(33rem, 92vw);
+    max-width: none;
+    overflow: visible;
+    color: var(--ink);
+  }
+  dialog::backdrop { background: rgba(32, 33, 36, 0.55); }
+  .ticket {
+    position: relative;
+    background: var(--check);
+    border-radius: 0 0 20px 20px;
+    box-shadow: 0 24px 48px -20px rgba(0, 0, 0, 0.55);
+  }
+  .ticket::before {
+    content: "";
+    position: absolute;
+    left: 0; right: 0; top: -9px;
+    height: 10px;
+    background: radial-gradient(circle at 8px 0, transparent 6px, var(--check) 6.5px) 0 0 / 16px 10px repeat-x;
+  }
+  .ticket-body { max-height: 80svh; overflow: auto; padding: 1.6rem 1.5rem 1.5rem; }
+  .ticket .cook-tag {
+    display: inline-block;
+    color: #FFFFFF;
+    background: var(--green);
+    font-weight: 500;
+    font-size: 0.9rem;
+    padding: 0.2rem 0.75rem;
+    border-radius: 999px;
+    margin-bottom: 0.7rem;
+  }
+  .ticket h2 {
+    font-weight: 600;
+    font-size: clamp(1.9rem, 7.5vw, 2.5rem);
+    line-height: 1.08;
+    letter-spacing: -0.02em;
+    margin: 0;
+    padding-right: 3rem;
+  }
+  .ticket .aka { margin: 0.35rem 0 0; color: var(--muted); font-size: 0.95rem; }
+  .ticket dl { margin: 0.6rem 0 0; }
+  .ticket dt {
+    font-weight: 600;
+    font-size: 0.92rem;
+    color: var(--green);
+    margin-top: 1.05rem;
+    padding-top: 1.05rem;
+    border-top: 1px solid var(--check-line);
+  }
+  .ticket dd { margin: 0.15rem 0 0; }
+  .ticket dd.watch span { background: linear-gradient(transparent 58%, var(--marker) 58%); }
+  .actions { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.4rem; }
+  .note { margin: 0.9rem 0 0; }
+  .close {
+    position: absolute;
+    right: 0.6rem; top: 0.6rem;
+    width: 44px; height: 44px;
+    border: 0;
+    border-radius: 50%;
+    background: transparent;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1;
+  }
+  .close svg { width: 22px; height: 22px; fill: var(--ink); }
+  .close:hover { background: rgba(31, 107, 74, 0.12); }
+
+  /* Under the pot */
+  section { margin-top: 3rem; }
+  h2.sec { font-weight: 600; font-size: 1.5rem; line-height: 1.2; letter-spacing: -0.01em; margin: 0 0 0.3rem; }
+  p.sub { margin: 0 0 1rem; color: var(--muted); max-width: 34rem; }
+
+  .family { list-style: none; padding: 0; margin: 0; counter-reset: gen; background: var(--bg); border: 1px solid var(--line); border-radius: 20px; overflow: hidden; }
+  .family li { counter-increment: gen; }
+  .family li + li { border-top: 1px solid #E8EAED; }
+  .family button {
+    width: 100%;
+    text-align: left;
+    background: transparent;
+    border: 0;
+    padding: 0.85rem 1.1rem;
+    min-height: 56px;
+    cursor: pointer;
+    display: grid;
+    grid-template-columns: 1.75rem 1fr auto;
+    align-items: center;
+    column-gap: 0.6rem;
+  }
+  .family button:hover { background: var(--soft); }
+  .family button::before { content: counter(gen); font-weight: 600; color: var(--green); }
+  .family b { font-weight: 600; }
+  .family span { color: var(--muted); font-size: 0.95rem; }
+
+  details.menu { margin-top: 2rem; }
+  details.menu summary {
+    list-style: none;
+    display: flex;
+    width: max-content;
+    max-width: 100%;
+    margin: 0 auto;
+    gap: 0.5rem;
+  }
+  details.menu summary::-webkit-details-marker { display: none; }
+  summary .chev { width: 18px; height: 18px; fill: var(--muted); }
+  details[open] summary .chev { transform: rotate(180deg); }
+  .chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; padding: 0; margin: 1.25rem 0 0; list-style: none; }
+  .chip {
+    min-height: 40px;
+    padding: 0.4rem 0.9rem;
+    font-size: 0.95rem;
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .chip:hover { background: var(--soft); }
+
+  footer { margin-top: 3.5rem; padding: 1.5rem 0 3rem; border-top: 1px solid #E8EAED; font-size: 0.95rem; color: var(--muted); text-align: center; }
+  footer p { margin: 0 0 0.3rem; }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="net" aria-hidden="true"></canvas>
+<div class="wrap">
+
+  <header>
+    <a class="logo" href="https://www.youtube.com/@aichef247" aria-label="AI Chef on YouTube"><img src="data:image/png;base64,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" width="110" height="88" alt="AI Chef"></a>
+    <h1>The AI Dictionary</h1>
+    <p class="lede">Tap a word in the pot, or search for one.</p>
+
+    <form class="search" id="ask" autocomplete="off" role="search">
+      <label class="sr" for="word">Search for an AI word</label>
+      <div class="bar">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14"/></svg>
+        <input id="word" name="word" type="search" enterkeyhint="search" placeholder="Search an AI word, like token" autocapitalize="none" spellcheck="false" aria-controls="drop">
+        <button class="clear" id="clear" type="button" aria-label="Clear search">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </div>
+      <ul class="drop" id="drop" aria-label="Matching words"></ul>
+    </form>
+  </header>
+
+  <main>
+    <div class="stage" id="stage" aria-label="AI words rising out of a pot. Tap one to read it.">
+      <div class="cloud" id="cloud"></div>
+      <div class="pot" id="pot" aria-hidden="true">
+        <div class="pot-in">
+          <svg class="layer" viewBox="0 0 360 350" role="presentation">
+            <defs>
+              <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+                <stop offset="0" stop-color="#FF9A1F" stop-opacity="0.5"/>
+                <stop offset="0.6" stop-color="#FF9A1F" stop-opacity="0.14"/>
+                <stop offset="1" stop-color="#FF9A1F" stop-opacity="0"/>
+              </radialGradient>
+              <linearGradient id="bark" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#8A5A34"/>
+                <stop offset="0.5" stop-color="#6E4326"/>
+                <stop offset="1" stop-color="#4A2C18"/>
+              </linearGradient>
+              <linearGradient id="split" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#E2B079"/>
+                <stop offset="1" stop-color="#B9814A"/>
+              </linearGradient>
+              <g id="log">
+                <rect x="-62" y="-13" width="124" height="26" rx="6" fill="url(#bark)"/>
+                <rect x="-58" y="-13" width="112" height="11" rx="4" fill="url(#split)"/>
+                <path d="M-40-9h34M4-6h30M-20-4h22" stroke="#A8743F" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+                <ellipse cx="62" cy="0" rx="7" ry="13" fill="#D9A56A"/>
+                <ellipse cx="62" cy="0" rx="3.5" ry="7" fill="none" stroke="#B07A45" stroke-width="1.5"/>
+              </g>
+            </defs>
+            <ellipse class="glow" cx="180" cy="300" rx="178" ry="66" fill="url(#glow)"/>
+            <ellipse cx="180" cy="338" rx="136" ry="7" fill="#000000" opacity="0.1"/>
+            <path d="M180 232v96" stroke="#1B1B1B" stroke-width="7" stroke-linecap="round"/>
+            <use href="#log" transform="translate(142 304) scale(-1 1) rotate(34) scale(0.8)"/>
+            <use href="#log" transform="translate(218 304) rotate(34) scale(0.8)"/>
+            <use href="#log" transform="translate(180 290) rotate(84) scale(0.66)"/>
+          </svg>
+          <canvas id="fire"></canvas>
+          <svg class="layer" viewBox="0 0 360 350" role="presentation">
+            <use href="#log" transform="translate(118 326) scale(-1 1) rotate(7)"/>
+            <use href="#log" transform="translate(242 326) rotate(7)"/>
+            <path d="M60 226 34 334M300 226l26 108" stroke="#1B1B1B" stroke-width="9" stroke-linecap="round" fill="none"/>
+            <path d="M26 336h18M316 336h18" stroke="#1B1B1B" stroke-width="7" stroke-linecap="round"/>
+            <path d="M52 112H26a12 12 0 0 0-12 12v8a12 12 0 0 0 12 12h26M308 112h26a12 12 0 0 1 12 12v8a12 12 0 0 1-12 12h-26" fill="none" stroke="#174F37" stroke-width="13" stroke-linecap="round"/>
+            <path d="M46 78h268v96a50 50 0 0 1-50 50H96a50 50 0 0 1-50-50z" fill="#1F6B4A"/>
+            <path d="M70 100v70a30 30 0 0 0 12 24" fill="none" stroke="#4C9274" stroke-width="9" stroke-linecap="round"/>
+            <path d="M56 224a124 13 0 0 0 248 0" fill="none" stroke="#1B1B1B" stroke-width="9" stroke-linecap="round"/>
+            <ellipse cx="180" cy="78" rx="142" ry="22" fill="#174F37"/>
+            <ellipse cx="180" cy="78" rx="126" ry="15" fill="#FBEBC2"/>
+            <circle class="bubble" cx="118" cy="78" r="7" fill="#FFFFFF"/>
+            <circle class="bubble b2" cx="196" cy="82" r="9" fill="#FFFFFF"/>
+            <circle class="bubble b3" cx="252" cy="76" r="6" fill="#FFFFFF"/>
+          </svg>
+        </div>
+      </div>
+      <button class="pill stir" id="stir" type="button">Stir the pot</button>
+    </div>
+
+    <section aria-labelledby="fam">
+      <h2 class="sec" id="fam">Meet the family</h2>
+      <p class="sub">AI is one family restaurant. Each cook joined because the cook before them kept messing something up.</p>
+      <ol class="family" id="family"></ol>
+    </section>
+
+    <details class="menu" id="menu">
+      <summary class="pill"><span id="menu-label">Show every word</span>
+        <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.41 8.59 12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
+      </summary>
+      <ul class="chips" id="all"></ul>
+    </details>
+  </main>
+
+  <footer>
+    <p>Made by Kola, the AI Chef. <a href="https://www.youtube.com/@aichef247">Watch the videos on YouTube</a>.</p>
+    <p>Word missing? Tell me in the comments of any video and I'll add it to the pot.</p>
+  </footer>
+</div>
+
+<dialog id="sheet" aria-labelledby="ticket-title">
+  <div class="ticket">
+    <button class="close" id="close" type="button" aria-label="Close">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+    </button>
+    <div class="ticket-body" id="ticket"></div>
+  </div>
+</dialog>
+
+<script>
+/* Each entry: w = word, aka = other names people type, cook = family member (optional),
+   k = kitchen version, s = where you've seen it, x = watch out. */
+var WORDS = [
+  { w: "AI", aka: ["artificial intelligence", "a.i."],
+    k: "AI is the whole restaurant. It's the name on the sign out front. Every cook inside is one kind of AI.",
+    s: "Your spam folder, your phone knowing your face, and ChatGPT are all AI.",
+    x: "It's a very big word. When somebody says AI, ask which cook they mean." },
+
+  { w: "Machine learning", aka: ["ml"], cook: "Grandpa. He sorts.",
+    k: "Grandpa kept every receipt for years. After a while he noticed that pasta people want wine and burger people want a Coke. Nobody taught him. He learned the pattern from the receipts.",
+    s: "Your email spam folder. The shows Netflix picks for you.",
+    x: "He only learns from what's written on the receipts. A face or a voice doesn't fit on a receipt." },
+
+  { w: "Deep learning", aka: ["dl"], cook: "Dad. He sees.",
+    k: "Dad put a line of helpers at the front door. The first one sees shapes. The next sees eyes and a nose. The last one says, That's Mr. Lee. Nobody told them what to look for.",
+    s: "Your phone unlocking with your face. Google Lens reading your handwriting.",
+    x: "He can tell you what he's looking at. He can't make anything new." },
+
+  { w: "Neural network", aka: ["neural net", "neural networks", "neurons"],
+    k: "The line of helpers itself. Each helper checks one small thing and passes a note to the next one, a bit like your brain.",
+    s: "It sits behind almost every AI tool you use today.",
+    x: "Even the builders can't always explain what each helper is doing." },
+
+  { w: "Generative AI", aka: ["gen ai", "genai", "generative"],
+    k: "Any cook who makes something new. A recipe, a picture, a song, an email.",
+    s: "ChatGPT writing for you. An app making a picture from your words.",
+    x: "New doesn't mean true. Check what it made." },
+
+  { w: "LLM", aka: ["large language model", "llms", "language model"], cook: "Mum. She writes.",
+    k: "Mum read every cookbook ever written. Tell her what you feel like and she writes you a brand new recipe, or an email, or a report.",
+    s: "ChatGPT, Claude, and Gemini are all Mum.",
+    x: "She never goes to the pantry. When she doesn't know, she sometimes guesses and sounds sure about it." },
+
+  { w: "RAG", aka: ["retrieval augmented generation", "retrieval-augmented generation", "retrieval"], cook: "The daughter. She checks.",
+    k: "Before Mum makes anything, her daughter runs to the pantry, sees what's really on the shelf, and tells Mum. At work, the pantry is your files.",
+    s: "When you give ChatGPT a file or a photo and ask about it.",
+    x: "If the pantry is messy or out of date, the answer will be too." },
+
+  { w: "AI agent", aka: ["agent", "agents", "agentic", "ai agents"], cook: "The grandkid. He does.",
+    k: "The grandkid goes and does the job. He sees the pantry is low, calls the supplier, and puts the order in.",
+    s: "Gemini filling your grocery cart. An AI that books the meeting for you.",
+    x: "He does exactly what you told him, even when you told him wrong. Check his work before anything goes out." },
+
+  { w: "Prompt", aka: ["prompts", "prompting"],
+    k: "Your order. It's what you type or say to the AI.",
+    s: "Every time you type in the ChatGPT box and press enter.",
+    x: "A vague order gets a vague plate. Say who it's for and what you want." },
+
+  { w: "Prompt engineering", aka: ["prompt engineer"],
+    k: "Ordering well. You say who it's for, how much, and how you like it.",
+    s: "Courses and job posts love this phrase.",
+    x: "You don't need a course. Add this line: Before you write anything, ask me three questions." },
+
+  { w: "Chatbot", aka: ["chat bot", "chatgpt", "claude", "gemini", "assistant", "bot"],
+    k: "The waiter at your table. You talk, and it brings back what the kitchen made.",
+    s: "ChatGPT, Claude, Gemini, Copilot. Also the help chat on a store's website.",
+    x: "The waiter is polite even when the kitchen got it wrong." },
+
+  { w: "Token", aka: ["tokens", "tokenization"],
+    k: "Mum doesn't read whole words. She chops them into small pieces first, like chopping an onion. Each piece is a token.",
+    s: "A short word is one piece. A long word, like pepperoni, gets chopped into a few.",
+    x: "AI tools count your pieces. Longer chats use more, and paid tools charge by the piece." },
+
+  { w: "Context window", aka: ["context", "context length"],
+    k: "The counter space. Everything in your chat has to fit on the counter. When it's full, the oldest stuff falls off.",
+    s: "A long chat where the AI forgets what you said at the start.",
+    x: "Start a fresh chat for a new job." },
+
+  { w: "Hallucination", aka: ["hallucinate", "hallucinations", "hallucinating", "making things up"],
+    k: "Mum serves a dish she made up and swears it was on the menu.",
+    s: "A quote nobody said. A wrong date. A link that goes nowhere.",
+    x: "It sounds just as sure when it's wrong. Check any fact that matters." },
+
+  { w: "Training", aka: ["train", "trained", "pretraining", "pre-training"],
+    k: "Cooking school. The years Mum spent reading every cookbook before she took her first order.",
+    s: "It happened before you ever opened the app.",
+    x: "School ended on a certain day. Look up knowledge cutoff." },
+
+  { w: "Training data", aka: ["dataset", "data set"],
+    k: "The cookbooks. Everything the AI read to learn.",
+    s: "Books, websites, and articles from all over the internet.",
+    x: "Bad cookbooks make a bad cook." },
+
+  { w: "Model", aka: ["models", "ai model"],
+    k: "One cook. ChatGPT, Claude, and Gemini each have a few cooks. Some are fast. Some are careful.",
+    s: "The little menu where you pick which version to use.",
+    x: "The biggest cook isn't always the right one for a small job." },
+
+  { w: "Parameters", aka: ["parameter", "weights"],
+    k: "The cook's habits. Billions of tiny dials set during cooking school, like how much salt she reaches for.",
+    s: "News stories that say a model has billions of parameters.",
+    x: "More dials doesn't always mean a better cook." },
+
+  { w: "Fine-tuning", aka: ["fine tuning", "finetuning", "fine-tune", "fine tune"],
+    k: "Sending a trained cook to a short class for one kind of food.",
+    s: "A company's AI that writes in the company's own style.",
+    x: "It costs time and money. Most people only need a better order, or RAG." },
+
+  { w: "Inference", aka: [],
+    k: "Dinner service. School is over and the cook is making your order right now.",
+    s: "Every time you press enter and wait for the answer.",
+    x: "It's a fancy word for the AI doing its job." },
+
+  { w: "Knowledge cutoff", aka: ["cutoff", "cut off", "cutoff date"],
+    k: "The last day of cooking school. The cook never read about anything that happened after it.",
+    s: "An AI that doesn't know last week's news unless it searches the web.",
+    x: "For anything recent, ask it to search, or check yourself." },
+
+  { w: "Temperature", aka: ["temp"],
+    k: "How adventurous the cook feels. Low means the same dish every time. High means surprises.",
+    s: "A setting inside some AI tools. Most apps set it for you.",
+    x: "High is fun for ideas and risky for facts." },
+
+  { w: "Multimodal", aka: ["multi-modal", "multi modal"],
+    k: "A cook who can read, look, listen, and talk.",
+    s: "Sending ChatGPT a photo of your fridge. Talking to it out loud.",
+    x: "It can still misread a blurry photo." },
+
+  { w: "Embedding", aka: ["embeddings", "word embeddings", "vector", "vectors"],
+    k: "A flavor label. The AI turns words into numbers so things that taste alike sit close together.",
+    s: "Search that finds what you meant when you used different words.",
+    x: "Close in flavor isn't the same as correct." },
+
+  { w: "Vector database", aka: ["vector db", "vector store"],
+    k: "A pantry sorted by flavor, so the daughter can grab what matches fast.",
+    s: "Behind company chatbots that answer from the company's own files.",
+    x: "It only knows what somebody put on the shelf." },
+
+  { w: "System prompt", aka: ["system message", "instructions", "custom instructions"],
+    k: "The house rules taped to the wall before any customer walks in.",
+    s: "Why a store's chatbot only talks about the store.",
+    x: "You usually can't see them, and they shape every answer." },
+
+  { w: "Memory", aka: ["memories"],
+    k: "The waiter remembering your usual.",
+    s: "ChatGPT knowing your name or your job in a brand new chat.",
+    x: "You can see and delete what it remembers in settings." },
+
+  { w: "Reasoning model", aka: ["reasoning", "thinking", "thinking mode", "thinking model", "extended thinking"],
+    k: "A cook who plans the whole meal on paper before touching a pan.",
+    s: "The Thinking option in ChatGPT, Claude, and Gemini.",
+    x: "It's slower. Save it for the hard problems." },
+
+  { w: "Diffusion model", aka: ["image generator", "image model", "diffusion", "ai art", "ai image"],
+    k: "A cook who starts with a messy plate and tidies it, step by step, until it's a picture.",
+    s: "Apps that make a picture from your words.",
+    x: "Hands and words inside the picture can come out wrong." },
+
+  { w: "Deepfake", aka: ["deep fake", "deepfakes"],
+    k: "A dish dressed up to look like it came from a famous chef. It didn't.",
+    s: "A fake video or voice of a real person, made with AI.",
+    x: "Check where it came from before you share it." },
+
+  { w: "Bias", aka: ["biased"],
+    k: "If the cookbooks only had one kind of food, the cook thinks that's all food.",
+    s: "An AI that treats some groups of people unfairly.",
+    x: "Ask who might be left out of the answer." },
+
+  { w: "Guardrails", aka: ["guardrail", "safety", "filters"],
+    k: "Kitchen safety rules. The things the cook is told never to serve.",
+    s: "When an AI says it can't help with that.",
+    x: "They aren't perfect. Sometimes they block too much, sometimes too little." },
+
+  { w: "Human in the loop", aka: ["hitl", "human-in-the-loop", "human review"],
+    k: "The head chef tasting the plate before it leaves the kitchen. That's you.",
+    s: "Checking the cart before the AI's order is paid for.",
+    x: "If nobody tastes it, nobody catches the mistake." },
+
+  { w: "API", aka: ["apis"],
+    k: "The window between the kitchen and other apps. An app hands in an order and gets a plate back.",
+    s: "AI features inside apps you already use.",
+    x: "If the kitchen changes its menu, the app can break." },
+
+  { w: "MCP", aka: ["model context protocol"],
+    k: "One plug that fits every kitchen tool. It lets the grandkid use your calendar, your email, and your files.",
+    s: "The Connect apps button inside AI tools.",
+    x: "Only plug in what you trust." },
+
+  { w: "Connector", aka: ["connectors", "tool", "tools", "tool use", "integration", "plugin", "plugins"],
+    k: "A tool you hand the grandkid. Your calendar, your email, your grocery app.",
+    s: "Connecting Gmail or Instacart to an AI app.",
+    x: "He can do more with every tool you hand him, so check his work." },
+
+  { w: "Copilot", aka: ["co-pilot", "microsoft copilot"],
+    k: "A helper cook standing next to you while you do the cooking.",
+    s: "AI helpers inside Word, Excel, and email. Microsoft also sells one called Copilot.",
+    x: "You're still the cook. It only helps." },
+
+  { w: "Automation", aka: ["automate", "automated"],
+    k: "A kitchen timer. Same step, same way, every time. No thinking needed.",
+    s: "An email that sends itself every Monday morning.",
+    x: "Not every job needs AI. Sometimes a timer is enough." },
+
+  { w: "Workflow", aka: ["workflows"],
+    k: "The recipe steps in order, from the order ticket to the plate.",
+    s: "The steps your team follows to get one job done.",
+    x: "Fix the steps first. AI on bad steps makes bad results faster." },
+
+  { w: "Algorithm", aka: ["algorithms"],
+    k: "A recipe. Steps a computer follows.",
+    s: "The thing that decides what you see next on social media.",
+    x: "Somebody chose those steps. They aren't neutral." },
+
+  { w: "Data", aka: [],
+    k: "Ingredients. Everything AI learns from or works with.",
+    s: "Your emails, your photos, your sales numbers.",
+    x: "Think before you hand over private ingredients." },
+
+  { w: "Computer vision", aka: ["vision", "image recognition"],
+    k: "Dad's eyes. AI that understands pictures and video.",
+    s: "Face unlock. Google Lens. A car that sees a stop sign.",
+    x: "Bad light or a strange angle can fool it." },
+
+  { w: "Speech recognition", aka: ["voice typing", "voice to text", "speech to text", "dictation"],
+    k: "Dad's ears. It turns talking into words on the screen.",
+    s: "The little microphone on your phone keyboard.",
+    x: "Names and accents can trip it up. Read it back." },
+
+  { w: "AGI", aka: ["artificial general intelligence", "superintelligence"],
+    k: "One cook who could run every station as well as any person.",
+    s: "News headlines and big promises.",
+    x: "It doesn't exist yet. People argue about when, or if, it will." },
+
+  { w: "GPU", aka: ["gpus", "chip", "chips", "nvidia"],
+    k: "The stove. The special computer chip that does the heavy cooking.",
+    s: "News about chip makers.",
+    x: "Stoves are costly, which is one reason some AI tools charge money." },
+
+  { w: "Data center", aka: ["data centre", "data centers", "datacenter"],
+    k: "A giant kitchen building full of stoves, where AI does its cooking.",
+    s: "News about huge buildings going up for AI.",
+    x: "They use a lot of power and water." },
+
+  { w: "Open-source model", aka: ["open source", "open-source", "open weights", "open model"],
+    k: "A recipe anyone can read, copy, and cook at home.",
+    s: "Free AI models people run on their own computers.",
+    x: "Free to use doesn't mean easy to set up." },
+
+  { w: "Benchmark", aka: ["benchmarks", "leaderboard"],
+    k: "A cooking contest. Every cook makes the same dish so you can compare them.",
+    s: "Charts that say which AI model is the best.",
+    x: "Winning a contest doesn't make it the best cook for your dinner." },
+
+  { w: "Few-shot", aka: ["few shot", "zero-shot", "zero shot", "one-shot", "one shot", "examples"],
+    k: "Showing the cook a photo of the dish you want before you order. Zero-shot means you order with no photo.",
+    s: "Pasting an email you like and saying, write it like this.",
+    x: "One good example beats a long explanation." },
+
+  { w: "Vibe coding", aka: ["vibe code", "vibecoding"],
+    k: "Telling the AI what app you want in plain words and letting it write the code.",
+    s: "Tools like Lovable that build a website from a sentence.",
+    x: "Test what it built. The mistakes are still yours." },
+
+  { w: "No-code", aka: ["no code", "nocode", "low-code", "low code"],
+    k: "A meal kit. You build an app from ready-made parts, with no chopping.",
+    s: "Building a form or a small app by dragging boxes around.",
+    x: "Great for simple dishes. Big ones may outgrow the kit." }
+];
+
+var FAMILY = ["Machine learning", "Deep learning", "LLM", "RAG", "AI agent"];
+var FAMILY_NAMES = { "Machine learning": "Grandpa", "Deep learning": "Dad", "LLM": "Mum", "RAG": "The daughter", "AI agent": "The grandkid" };
+var ICON_SEARCH = "M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14";
+
+var form = document.getElementById("ask");
+var input = document.getElementById("word");
+var drop = document.getElementById("drop");
+var sheet = document.getElementById("sheet");
+var ticket = document.getElementById("ticket");
+var stage = document.getElementById("stage");
+var cloud = document.getElementById("cloud");
+var potEl = document.getElementById("pot");
+var current = null;
+
+function norm(s) { return String(s).toLowerCase().replace(/[^a-z0-9 ]+/g, " ").replace(/\s+/g, " ").trim(); }
+function slug(s) { return norm(s).replace(/ /g, "-"); }
+function el(tag, cls, text) {
+  var n = document.createElement(tag);
+  if (cls) n.className = cls;
+  if (text != null) n.textContent = text;
+  return n;
+}
+function icon(path) {
+  var s = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+  s.setAttribute("viewBox", "0 0 24 24"); s.setAttribute("aria-hidden", "true");
+  var p = document.createElementNS("http://www.w3.org/2000/svg", "path");
+  p.setAttribute("d", path); s.appendChild(p);
+  return s;
+}
+function names(e) { return [e.w].concat(e.aka || []).map(norm); }
+
+function find(q) {
+  var n = norm(q);
+  if (!n) return [];
+  var exact = [], starts = [], has = [];
+  WORDS.forEach(function (e) {
+    var ns = names(e);
+    if (ns.indexOf(n) !== -1) exact.push(e);
+    else if (ns.some(function (x) { return x.indexOf(n) === 0; })) starts.push(e);
+    else if (n.length > 2 && ns.some(function (x) { return x.indexOf(n) !== -1; })) has.push(e);
+  });
+  return exact.concat(starts, has);
+}
+
+function kitchenPrompt(word) {
+  return 'Explain the AI word "' + word + '" like I\'m 10 years old. Use one kitchen or restaurant example. ' +
+    'Tell me what job it does, where I\'ve already seen it, and one thing it gets wrong. Keep it under 80 words.';
+}
+
+function setHash(h) { try { history.replaceState(null, "", h ? "#" + h : location.pathname + location.search); } catch (err) { /* file preview */ } }
+
+function openSheet() {
+  closeDrop();
+  if (!sheet.open) { if (sheet.showModal) sheet.showModal(); else sheet.setAttribute("open", ""); }
+  ticket.scrollTop = 0;
+  paused = true;
+}
+
+function anotherWord() {
+  var pool = WORDS.filter(function (e) { return e !== current; });
+  showEntry(pool[Math.floor(Math.random() * pool.length)]);
+}
+
+function showEntry(e) {
+  current = e;
+  ticket.textContent = "";
+  if (e.cook) ticket.appendChild(el("span", "cook-tag", e.cook));
+  var h = el("h2", null, e.w); h.id = "ticket-title";
+  ticket.appendChild(h);
+  if (e.aka && e.aka.length) ticket.appendChild(el("p", "aka", "Also called " + e.aka.slice(0, 3).join(", ")));
+
+  var dl = el("dl");
+  dl.appendChild(el("dt", null, "In the kitchen"));
+  dl.appendChild(el("dd", null, e.k));
+  dl.appendChild(el("dt", null, "Where you've seen it"));
+  dl.appendChild(el("dd", null, e.s));
+  dl.appendChild(el("dt", null, "Watch out"));
+  var dd = el("dd", "watch");
+  dd.appendChild(el("span", null, e.x));
+  dl.appendChild(dd);
+  ticket.appendChild(dl);
+
+  var actions = el("div", "actions");
+  var again = el("button", "pill solid", "Pull another word");
+  again.type = "button";
+  again.addEventListener("click", anotherWord);
+  actions.appendChild(again);
+  ticket.appendChild(actions);
+
+  setHash(slug(e.w));
+  openSheet();
+}
+
+function showMissing(q) {
+  current = null;
+  var word = q.trim();
+  ticket.textContent = "";
+  var h = el("h2", null, "Not in the pot yet"); h.id = "ticket-title";
+  ticket.appendChild(h);
+  var p = el("p", "note");
+  p.appendChild(document.createTextNode("I haven't written a ticket for "));
+  p.appendChild(el("b", null, word));
+  p.appendChild(document.createTextNode(". You can still get the kitchen version. This opens ChatGPT with the question already typed in."));
+  ticket.appendChild(p);
+
+  var prompt = kitchenPrompt(word);
+  var actions = el("div", "actions");
+  var a = el("a", "pill solid", "Ask ChatGPT the kitchen way");
+  a.href = "https://chatgpt.com/?q=" + encodeURIComponent(prompt);
+  a.target = "_blank";
+  a.rel = "noopener";
+  actions.appendChild(a);
+
+  var c = el("button", "pill", "Copy the question");
+  c.type = "button";
+  c.addEventListener("click", function () {
+    var done = function () { c.textContent = "Copied"; setTimeout(function () { c.textContent = "Copy the question"; }, 2000); };
+    function fallback() {
+      var ta = el("textarea"); ta.value = prompt; ta.style.position = "fixed"; ta.style.opacity = "0";
+      sheet.appendChild(ta); ta.select();
+      try { document.execCommand("copy"); done(); } catch (err) { c.textContent = "Press and hold to copy"; }
+      sheet.removeChild(ta);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(prompt).then(done, fallback);
+    else fallback();
+  });
+  actions.appendChild(c);
+  ticket.appendChild(actions);
+
+  var n = el("p", "note");
+  n.appendChild(document.createTextNode("Want it added to the pot? "));
+  var y = el("a", null, "Tell me in the comments on YouTube");
+  y.href = "https://www.youtube.com/@aichef247";
+  n.appendChild(y);
+  n.appendChild(document.createTextNode("."));
+  ticket.appendChild(n);
+  openSheet();
+}
+
+document.getElementById("close").addEventListener("click", function () { sheet.close(); });
+sheet.addEventListener("click", function (ev) { if (ev.target === sheet) sheet.close(); });
+sheet.addEventListener("close", function () { paused = false; last = 0; setHash(""); });
+
+/* ---------- Search ---------- */
+var hits = [], active = -1;
+
+function closeDrop() { form.classList.remove("open"); active = -1; }
+
+function renderDrop() {
+  var q = input.value;
+  form.classList.toggle("has-text", q.length > 0);
+  drop.textContent = "";
+  active = -1;
+  if (!norm(q)) { closeDrop(); return; }
+  hits = find(q).slice(0, 6);
+  if (!hits.length) {
+    drop.appendChild(el("li", "sug-none", "No ticket for that word yet. Press Enter to get the kitchen version anyway."));
+  }
+  hits.forEach(function (e, i) {
+    var li = el("li");
+    var b = el("button", "sug");
+    b.type = "button";
+    b.appendChild(icon(ICON_SEARCH));
+    var label = el("span", null, e.w);
+    b.appendChild(label);
+    if (e.cook) b.appendChild(el("small", null, FAMILY_NAMES[e.w] || ""));
+    /* pointerdown fires before the input loses focus, so the list is still there to tap */
+    b.addEventListener("pointerdown", function (ev) { ev.preventDefault(); });
+    b.addEventListener("click", function () { input.value = e.w; form.classList.add("has-text"); showEntry(e); });
+    li.appendChild(b);
+    drop.appendChild(li);
+  });
+  form.classList.add("open");
+}
+
+function setActive(i) {
+  var rows = drop.querySelectorAll(".sug");
+  if (!rows.length) return;
+  active = (i + rows.length) % rows.length;
+  rows.forEach(function (r, n) { r.classList.toggle("on", n === active); });
+}
+
+input.addEventListener("input", renderDrop);
+input.addEventListener("focus", function () { form.classList.add("focus"); if (norm(input.value)) renderDrop(); });
+input.addEventListener("blur", function () { form.classList.remove("focus"); setTimeout(closeDrop, 120); });
+input.addEventListener("keydown", function (ev) {
+  if (ev.key === "ArrowDown") { ev.preventDefault(); if (!form.classList.contains("open")) renderDrop(); setActive(active + 1); }
+  else if (ev.key === "ArrowUp") { ev.preventDefault(); setActive(active - 1); }
+  else if (ev.key === "Escape") { closeDrop(); }
+});
+document.getElementById("clear").addEventListener("click", function () { input.value = ""; renderDrop(); input.focus(); });
+form.addEventListener("submit", function (ev) {
+  ev.preventDefault();
+  var q = input.value;
+  if (!norm(q)) { input.focus(); return; }
+  if (active >= 0 && hits[active]) { showEntry(hits[active]); return; }
+  var found = find(q);
+  if (found.length) showEntry(found[0]); else showMissing(q);
+});
+
+/* ---------- Lists under the pot ---------- */
+var fam = document.getElementById("family");
+FAMILY.forEach(function (name) {
+  var e = WORDS.filter(function (x) { return x.w === name; })[0];
+  var li = el("li");
+  var b = el("button");
+  b.type = "button";
+  b.appendChild(el("b", null, FAMILY_NAMES[name]));
+  b.appendChild(el("span", null, e.w));
+  b.addEventListener("click", function () { showEntry(e); });
+  li.appendChild(b);
+  fam.appendChild(li);
+});
+
+var all = document.getElementById("all");
+WORDS.slice().sort(function (a, b) { return a.w.toLowerCase() < b.w.toLowerCase() ? -1 : 1; }).forEach(function (e) {
+  var li = el("li");
+  var b = el("button", "chip", e.w);
+  b.type = "button";
+  b.addEventListener("click", function () { showEntry(e); });
+  li.appendChild(b);
+  all.appendChild(li);
+});
+var menu = document.getElementById("menu");
+var menuLabel = document.getElementById("menu-label");
+function labelMenu() { menuLabel.textContent = menu.open ? "Hide the word list" : "Show all " + WORDS.length + " words"; }
+menu.addEventListener("toggle", labelMenu);
+labelMenu();
+
+/* ---------- The pot ---------- */
+var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+var paused = false, last = 0, clock = 0, spawnClock = 0, laneTurn = 0;
+var floats = [];
+var deck = [];
+var RISE = 15;            /* seconds for a word to float from the pot to the top */
+var dims = { w: 0, h: 0, mouthX: 0, mouthY: 0, lanes: 3, gap: 1.3 };
+
+function shuffle(a) {
+  for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; }
+  return a;
+}
+function nextEntry() {
+  var onStage = floats.map(function (f) { return f.entry; });
+  for (var tries = 0; tries < WORDS.length; tries++) {
+    if (!deck.length) deck = shuffle(WORDS.slice());
+    var e = deck.pop();
+    if (onStage.indexOf(e) === -1) return e;
+  }
+  return WORDS[0];
+}
+
+function measure() {
+  var s = stage.getBoundingClientRect();
+  var p = potEl.getBoundingClientRect();
+  dims.w = s.width;
+  dims.h = s.height;
+  dims.mouthX = p.left - s.left + p.width / 2;
+  dims.mouthY = p.top - s.top + p.height * (78 / 350) - 22;
+  dims.lanes = Math.max(3, Math.min(5, Math.floor(s.width / 170)));
+  var speed = (dims.mouthY + 60) / RISE;               /* px per second */
+  dims.gap = 138 / (speed * dims.lanes);               /* seconds between words */
+}
+
+function makeWord(entry) {
+  var b = el("button", "word" + (entry.cook ? " cook" : ""), entry.w);
+  b.type = "button";
+  return b;
+}
+
+function spawn(startT) {
+  var entry = nextEntry();
+  var b = makeWord(entry);
+  cloud.appendChild(b);
+  /* visit lanes in a spread-out order so neighbours don't rise side by side */
+  var order = (dims.lanes === 3 ? [0, 2, 1] : dims.lanes === 4 ? [0, 2, 1, 3] : [0, 3, 1, 4, 2]);
+  var lane = order[laneTurn % order.length];
+  laneTurn++;
+  var laneW = dims.w / dims.lanes;
+  var f = {
+    el: b, entry: entry, t: startT || 0, hold: false, fast: false,
+    w: b.offsetWidth, hgt: b.offsetHeight,
+    x0: dims.mouthX + (Math.random() - 0.5) * 70,
+    x1: laneW * (lane + 0.5),
+    phase: Math.random() * 6.28
+  };
+  b.addEventListener("pointerenter", function () { f.hold = true; });
+  b.addEventListener("pointerleave", function () { f.hold = false; });
+  b.addEventListener("focus", function () { f.hold = true; });
+  b.addEventListener("blur", function () { f.hold = false; });
+  b.addEventListener("click", function () {
+    b.classList.add("pop");
+    b.style.transform += " scale(1.25)";
+    f.fast = true;
+    setTimeout(function () { showEntry(entry); }, 150);
+  });
+  floats.push(f);
+  place(f);
+}
+
+function place(f) {
+  var t = f.t;
+  var y = dims.mouthY + (-60 - dims.mouthY) * t;
+  var spread = Math.min(1, t * 2.4); spread = 1 - (1 - spread) * (1 - spread);
+  var x = f.x0 + (f.x1 - f.x0) * spread + Math.sin(clock * 0.7 + f.phase) * 7;
+  var half = f.w / 2;
+  x = Math.max(half + 4, Math.min(dims.w - half - 4, x));
+  var grow = 0.72 + 0.28 * Math.min(1, t * 6);
+  var op = t < 0.07 ? t / 0.07 : (t > 0.86 ? (1 - t) / 0.14 : 1);
+  f.el.style.opacity = Math.max(0, op).toFixed(3);
+  if (!f.el.classList.contains("pop")) {
+    f.el.style.transform = "translate3d(" + (x - half).toFixed(1) + "px," + (y - f.hgt / 2).toFixed(1) + "px,0) scale(" + grow.toFixed(3) + ")";
+  }
+}
+
+function frame(now) {
+  requestAnimationFrame(frame);
+  if (paused || document.hidden) { last = 0; return; }
+  if (!last) { last = now; return; }
+  var dt = Math.min(0.05, (now - last) / 1000);
+  last = now;
+  clock += dt;
+  spawnClock += dt;
+  if (spawnClock >= dims.gap) { spawnClock = 0; spawn(0); }
+  for (var i = floats.length - 1; i >= 0; i--) {
+    var f = floats[i];
+    if (!f.hold || f.fast) f.t += (dt / RISE) * (f.fast ? 9 : 1);
+    if (f.t >= 1) { cloud.removeChild(f.el); floats.splice(i, 1); continue; }
+    place(f);
+  }
+}
+
+function fillStill() {
+  cloud.textContent = "";
+  var picks = shuffle(WORDS.slice()).slice(0, 9);
+  picks.forEach(function (e) {
+    var b = makeWord(e);
+    b.addEventListener("click", function () { showEntry(e); });
+    cloud.appendChild(b);
+  });
+}
+
+function batch() {
+  var count = Math.round(RISE / dims.gap * 0.86);
+  for (var i = 0; i < count; i++) spawn(0.86 * (1 - i / count));
+}
+
+function startPot() {
+  if (reduce) { stage.classList.add("still"); fillStill(); return; }
+  measure();
+  batch();                 /* start with a pot that is already steaming */
+  requestAnimationFrame(frame);
+  if (window.ResizeObserver) new ResizeObserver(function () {
+    measure();
+    var laneW = dims.w / dims.lanes;
+    floats.forEach(function (f, i) { f.x1 = laneW * ((i % dims.lanes) + 0.5); });
+  }).observe(stage);
+}
+
+document.getElementById("stir").addEventListener("click", function () {
+  if (reduce) { fillStill(); return; }
+  potEl.classList.remove("wobble");
+  void potEl.offsetWidth;
+  potEl.classList.add("wobble");
+  floats.forEach(function (f) { f.fast = true; });
+  spawnClock = 0;
+  setTimeout(batch, 380);  /* a fresh batch comes up out of the pot */
+});
+
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(startPot); else startPot();
+
+/* ---------- The wood fire under the pot ----------
+   Small puffs of heat rise out of the logs, sway, shrink and cool. Where puffs overlap
+   the fire is hotter. Each spot is then painted with a fire colour, so the flames come
+   out as soft tongues that are never the same twice. */
+(function () {
+  var cv = document.getElementById("fire");
+  var ctx = cv && cv.getContext && cv.getContext("2d");
+  if (!ctx) return;
+  var W = 110, H = 96, STEPS = 64;
+  var field = new Float32Array(W * H);
+  var buf = document.createElement("canvas");
+  buf.width = W; buf.height = H;
+  var bctx = buf.getContext("2d");
+  var img = bctx.createImageData(W, H);
+
+  /* cold edge of the flame to the white-hot middle */
+  var stops = [
+    [0.00, 190, 30, 0, 0.00],
+    [0.10, 205, 40, 0, 0.00],
+    [0.20, 222, 62, 4, 0.86],
+    [0.38, 240, 104, 10, 0.97],
+    [0.58, 252, 156, 26, 1.00],
+    [0.78, 255, 208, 84, 1.00],
+    [1.00, 255, 244, 196, 1.00]
+  ];
+  var pal = [];
+  for (var i = 0; i <= STEPS; i++) {
+    var t = i / STEPS, a = stops[0], b = stops[stops.length - 1];
+    for (var s = 0; s < stops.length - 1; s++) if (t >= stops[s][0] && t <= stops[s + 1][0]) { a = stops[s]; b = stops[s + 1]; break; }
+    var k = (t - a[0]) / ((b[0] - a[0]) || 1);
+    pal.push([a[1] + (b[1] - a[1]) * k, a[2] + (b[2] - a[2]) * k, a[3] + (b[3] - a[3]) * k, (a[4] + (b[4] - a[4]) * k) * 255]);
+  }
+
+  var puffs = [], clock = 0, owed = 0;
+  var DT = 1 / 30, CX = W / 2, BASE = H - 9;
+
+  function gauss() { return (Math.random() + Math.random() + Math.random() - 1.5) / 1.5; }
+
+  function spawn() {
+    puffs.push({
+      x: CX + gauss() * W * 0.4,
+      y: BASE + Math.random() * 5,
+      r: 7 + Math.random() * 6,
+      rise: 34 + Math.random() * 30,
+      life: 0,
+      span: 0.75 + Math.random() * 0.75,
+      seed: Math.random() * 6.28,
+      sway: 5 + Math.random() * 9
+    });
+  }
+
+  function step() {
+    clock += DT;
+    owed += DT * 84;                         /* new puffs each second */
+    while (owed >= 1) { owed -= 1; spawn(); }
+    for (var i = puffs.length - 1; i >= 0; i--) {
+      var p = puffs[i];
+      p.life += DT;
+      if (p.life >= p.span) { puffs.splice(i, 1); continue; }
+      p.y -= p.rise * DT;
+      p.x += (Math.sin(clock * 3.1 + p.seed) * p.sway + (CX - p.x) * 0.28) * DT;
+    }
+  }
+
+  function paint() {
+    field.fill(0);
+    for (var i = 0; i < puffs.length; i++) {
+      var p = puffs[i];
+      var age = p.life / p.span;
+      var rx = p.r * (1 - age * 0.72), ry = rx * 1.75;
+      var power = (1 - age) * (age < 0.12 ? age / 0.12 : 1);
+      var x0 = Math.max(0, Math.floor(p.x - rx)), x1 = Math.min(W - 1, Math.ceil(p.x + rx));
+      var y0 = Math.max(0, Math.floor(p.y - ry)), y1 = Math.min(H - 1, Math.ceil(p.y + ry));
+      for (var y = y0; y <= y1; y++) {
+        var dy = (y - p.y) / ry, row = y * W;
+        for (var x = x0; x <= x1; x++) {
+          var dx = (x - p.x) / rx, d = dx * dx + dy * dy;
+          if (d < 1) { var f = 1 - d; field[row + x] += f * f * power; }
+        }
+      }
+    }
+    var d8 = img.data;
+    for (var n = 0, q = 0; n < field.length; n++, q += 4) {
+      var v = field[n] * 0.3;
+      var c = pal[v >= 1 ? STEPS : (v * STEPS) | 0];
+      d8[q] = c[0]; d8[q + 1] = c[1]; d8[q + 2] = c[2]; d8[q + 3] = c[3];
+    }
+    bctx.putImageData(img, 0, 0);
+    ctx.clearRect(0, 0, cv.width, cv.height);
+    ctx.imageSmoothingEnabled = true;
+    ctx.imageSmoothingQuality = "high";
+    ctx.drawImage(buf, 0, 0, cv.width, cv.height);
+  }
+
+  function size() {
+    var r = cv.getBoundingClientRect(), dpr = Math.min(2, window.devicePixelRatio || 1);
+    cv.width = Math.max(1, Math.round(r.width * dpr));
+    cv.height = Math.max(1, Math.round(r.height * dpr));
+    paint();
+  }
+
+  for (var warm = 0; warm < 60; warm++) step();   /* light the fire before it is first shown */
+  size();
+  window.addEventListener("resize", size);
+  if (reduce) return;                              /* a still fire for people who turn motion off */
+
+  var then = 0;
+  (function loop(now) {
+    requestAnimationFrame(loop);
+    if (document.hidden) return;
+    if (now - then < 32) return;                   /* about 30 pictures a second */
+    then = now;
+    step();
+    paint();
+  })(0);
+})();
+
+/* ---------- The faint neural network in the background ---------- */
+(function () {
+  var c = document.getElementById("net");
+  var ctx = c.getContext && c.getContext("2d");
+  if (!ctx) return;
+  function rng(seed) { return function () { seed |= 0; seed = seed + 0x6D2B79F5 | 0; var t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+  function draw() {
+    var w = window.innerWidth, h = window.innerHeight, dpr = Math.min(2, window.devicePixelRatio || 1);
+    c.width = w * dpr; c.height = h * dpr;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.clearRect(0, 0, w, h);
+    var rand = rng(247);
+    /* nodes on a loose grid, so they spread evenly and never clump */
+    var cell = 120, nodes = [];
+    for (var gy = -1; gy * cell < h + cell; gy++) {
+      for (var gx = -1; gx * cell < w + cell; gx++) {
+        if (rand() < 0.22) continue;
+        nodes.push({ x: (gx + 0.15 + rand() * 0.7) * cell, y: (gy + 0.15 + rand() * 0.7) * cell, r: 2.2 + rand() * 2, g: rand() < 0.12 });
+      }
+    }
+    ctx.lineWidth = 1;
+    ctx.strokeStyle = "rgba(31, 31, 31, 0.085)";
+    ctx.beginPath();
+    for (var i = 0; i < nodes.length; i++) {
+      for (var j = i + 1; j < nodes.length; j++) {
+        var dx = nodes[i].x - nodes[j].x, dy = nodes[i].y - nodes[j].y;
+        if (dx * dx + dy * dy < 165 * 165) { ctx.moveTo(nodes[i].x, nodes[i].y); ctx.lineTo(nodes[j].x, nodes[j].y); }
+      }
+    }
+    ctx.stroke();
+    nodes.forEach(function (n) {
+      ctx.fillStyle = n.g ? "rgba(31, 107, 74, 0.42)" : "rgba(31, 31, 31, 0.2)";
+      ctx.beginPath(); ctx.arc(n.x, n.y, n.r, 0, 6.2832); ctx.fill();
+    });
+  }
+  draw();
+  var timer;
+  window.addEventListener("resize", function () { clearTimeout(timer); timer = setTimeout(draw, 150); });
+})();
+
+/* Open straight to a word from a link like #token */
+(function () {
+  var h = decodeURIComponent((location.hash || "").replace(/^#/, ""));
+  if (!h) return;
+  var hit = WORDS.filter(function (e) { return slug(e.w) === h; })[0];
+  if (hit) showEntry(hit);
+})();
+</script>
+</body>
+</html>
