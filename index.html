@@ -768,6 +768,20 @@ function kitchenPrompt(word) {
 
 function setHash(h) { try { history.replaceState(null, "", h ? "#" + h : location.pathname + location.search); } catch (err) { /* file preview */ } }
 
+/* Visit tracking (GoatCounter). Counts which words people open. No cookies. */
+function track(name, title) {
+  var tries = 0;
+  (function send() {
+    try {
+      if (window.goatcounter && window.goatcounter.count) {
+        window.goatcounter.count({ path: name, title: title || name, event: true });
+        return;
+      }
+    } catch (err) { return; }
+    if (++tries < 20) setTimeout(send, 500);
+  })();
+}
+
 function openSheet() {
   closeDrop();
   if (!sheet.open) { if (sheet.showModal) sheet.showModal(); else sheet.setAttribute("open", ""); }
@@ -808,11 +822,13 @@ function showEntry(e) {
 
   setHash(slug(e.w));
   openSheet();
+  track("word-" + slug(e.w), e.w);
 }
 
 function showMissing(q) {
   current = null;
   var word = q.trim();
+  track("missing-" + word.toLowerCase().slice(0, 40), word.slice(0, 40));
   ticket.textContent = "";
   var h = el("h2", null, "Not in the pot yet"); h.id = "ticket-title";
   ticket.appendChild(h);
@@ -1252,5 +1268,6 @@ if (document.fonts && document.fonts.ready) document.fonts.ready.then(startPot);
   if (hit) showEntry(hit);
 })();
 </script>
+<script data-goatcounter="https://aichef.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
